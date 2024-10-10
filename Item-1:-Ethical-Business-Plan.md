@@ -5,7 +5,7 @@ Business plans will have the components of Company Name (1.A), Long-Term Vision 
 A. Company Name: Orange
 
 B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below.
-    A. Core Values - Give core values of the company answering questions: How do you want to be thought of? What are the details of the core values of the company? (write in full paragraphs not bullets)
+    1. Core Values - Give core values of the company answering questions: How do you want to be thought of? What are the details of the core values of the company? (write in full paragraphs not bullets)
 
     B. Motivation - Give an understanding of the desired company culture by answering: What do you love? What do you fear? (write in full paragraphs not bullets)
     Goals: Our goal is to provide users with an accessible way to manage their health data. We will do this by helping users collect their own medical data  via a smart watch that tracks their health data. We also want to make it easier for users to provide their health data to their primary care doctor so that they can get faster and more accurate diagnoses from them. 
