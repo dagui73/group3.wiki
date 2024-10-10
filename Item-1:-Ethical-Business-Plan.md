@@ -1,29 +1,21 @@
 Item 1: Ethical Business Plan
 
-Business plans will have the components of Company Name (1.A), Long-Term Vision Statement (1.B) as well as a discussion of Strategy (1.C.1 and 1.C.2) but may not typically include a discussion of ethics and how potential ethical impacts/issues/pitfalls that the company in the pursuit of its vision may encounter. You are going to create an "Ethical Business Plan" which does address ethical issues (see items 1.C.3 and 1.C.4 below). Item1's GitHub wiki page should include all of the following named sections and subsections (please keep these section/sub-section names exactly to facilitate peer reviewing).
-(please keep these section/sub-section names exactly to facilitate peer reviewing).
+Business plans will have the components of Company Name (1.A), Long-Term Vision Statement (1.B) as well as a discussion of Strategy (1.C.1 and 1.C.2) but may not typically include a discussion of ethics and how potential ethical impacts/issues/pitfalls that the company in the pursuit of its vision may encounter. You are going to create an "Ethical Business Plan" which does address ethical issues (see items 1.C.3 and 1.C.4 below). Item1's GitHub wiki page should include all of the following named sections and subsections (please keep these section/sub-section names exactly to facilitate peer reviewing).(please keep these section/sub-section names exactly to facilitate peer reviewing).
+
 A. Company Name: Orange
 
 B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below.
-    1. Core Values - Give core values of the company answering questions: How do you want to be thought of? What are the details of the core values of the company? (write in full paragraphs not bullets)
-
-    B. Motivation - Give an understanding of the desired company culture by answering: What do you love? What do you fear? (write in full paragraphs not bullets)
+   
     Goals: Our goal is to provide users with an accessible way to manage their health data. We will do this by helping users collect their own medical data  via a smart watch that tracks their health data. We also want to make it easier for users to provide their health data to their primary care doctor so that they can get faster and more accurate diagnoses from them. 
-    C. Summary: summary in 6 words or less the company's culture
+
     Idea Origination: The idea originated as some of our group members have been wanting to workout a bit more and be more active overall. For this reason we all decided that a smartwatch would be a great tool to help us reach our fitness and health goals.
-            Example of Googles Cultural Summary:
+
     Purpose/Values/Mission: At Orange, it is our mission to empower people to reach their health and fitness goals in a practical way while making it more fun and more accessible. We understand that health data is sensitive information and for this reason we hold privacy as our number 1 company value. We believe that users should be in charge of their own data and for this reason all collected data is stored on the smartwatch itself or on the user's own phone until the user decides they want to share it with their healthcare provider. 
 
     Key Questions: 
-                Openness
-
-                Innovation
+                
 1. What engages our passions? -Want individuals to live a healthy life. We want the wellness of our community to create a healthier community.
-                Excellence that comes with smartness
 2. How do we protect our user's data? We won't sell any data. Encryption?
-                Hands-on approach
-
-                Small-company-family rapport
 
 C. Strategy with Ethical Impacts AND Ethical Safeguards: for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
 
