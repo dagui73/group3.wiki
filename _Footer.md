@@ -1,11 +1,15 @@
 Business plans will have the components of Company Name (1.A), Long-Term Vision Statement (1.B) as well as a discussion of Strategy (1.C.1 and 1.C.2) but may not typically include a discussion of ethics and how potential ethical impacts/issues/pitfalls that the company in the pursuit of its vision may encounter. You are going to create an "Ethical Business Plan" which does address ethical issues (see items 1.C.3 and 1.C.4 below). Item1's GitHub wiki page should include all of the following named sections and subsections (please keep these section/sub-section names exactly to facilitate peer reviewing).
-A. Company Name of Fictitious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
+A. Company Name: Orange
 B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below.
 
     Goals: what are the goals?
     Idea Origination: where did your idea come from ( a class, a job, a need)?
     Purpose/Values/Mission: what is the purpose, values, and mission?
-    Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
+    Key Questions: 
+
+1. What engages our passions? -Want individuals to live a healthy life. We want the wellness of our community to create a healthier community.
+2. How do we protect our user's data? We won't sell any data. Encryption?
+
 
 C. Strategy with Ethical Impacts AND Ethical Safeguards: for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
 
