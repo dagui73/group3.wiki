@@ -2,8 +2,8 @@ Business plans will have the components of Company Name (1.A), Long-Term Vision 
 A. Company Name: Orange
 B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below.
 
-    Goals: what are the goals?
-    Idea Origination: where did your idea come from ( a class, a job, a need)?
+    Goals: Our goal is to provide users with an accessible way to manage their health data. We will do this by helping users collect their own medical data  via a smart watch that tracks their health data. We also want to make it easier for users to provide their health data to their primary care doctor. 
+    Idea Origination: The idea originated as some of our group members have been wanting to workout a bit more and be more active overall. For this reason we all decided that a smartwatch would be a great tool to help us reach our fitness and health goals.
     Purpose/Values/Mission: what is the purpose, values, and mission?
     Key Questions: 
 
