@@ -7,7 +7,7 @@ Orange
 
 ## 1.B. Long-Term Vision Statement
 ### 1.B.1. Goals
-Our goal is to provide users with an accessible way to manage their health data. We will do this by helping users collect their own medical data  via a smart watch that tracks their health data. We also want to make it easier for users to provide their health data to their primary care doctor so that they can get faster and more accurate diagnoses from them.
+Our goal is to provide users with an accessible way to manage their health data. We will do this by helping users collect their own medical data  via a smartwatch that tracks their health data. We also want to make it easier for users to provide their health data to their primary care doctor so that they can get faster and more accurate diagnoses from them.
 
 ### 1.B.2. Idea Origination
 The idea originated as some of our group members have been wanting to workout a bit more and be more active overall. For this reason we all decided that a smartwatch would be a great tool to help us reach our fitness and health goals.
@@ -32,7 +32,7 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Description |
 | --- | ----- | ----------- |
 | 1   | Protect Customer Data | We will protect our customer's data. To achieve this, we will encrypt user data and implement policy to ensure the data is kept as local as possible. |
-| 2   |       |             |
+| 2   | Design Smartwatch | We will create a smartwatch that will allow users to track vital health and fitness data and share it with their primary care doctor only when they want to. The smartwatch will collect data with an array of sensors and communicate that data to the user’s phone where the data will be stored. Once the data is on the user’s phone they will be able to share specific data with their primary care provider. |
 | 3   |       |             |
 
 ### 1.C.2. Metrics
@@ -41,7 +41,7 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Metrics |
 | --- | ----- | ------- |
 | 1   | Protect Customer Data | Real world metrics: detect if our customer data is found on the internet.<br>Statistics from a bug bounty program: pay a third party to report vulnerabilities.<br>Information from a security audit: pay a specialist to asses the security of our system. |
-| 2   |       |         |
+| 2   | Design Smartwatch |         |
 | 3   |       |         |
 
 ### 1.C.3. Ethical Impact(s)/Issue(s)
@@ -50,7 +50,7 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Ethical Impact(s)/Issue(s) |
 | --- | ----- | ------- |
 | 1   | Protect Customer Data | 1. User Privacy: Keep sensitive information private<br>2. Data Security: Protect private information from leaks<br>3. Information Misuse: Access to private information poses risk of it being misused |
-| 2   |       |         |
+| 2   | Design Smart Watch |         |
 | 3   |       |         |
 
 ### 1.C.4. Ethical Safeguards
@@ -59,5 +59,5 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Ethical Safeguards |
 | --- | ----- | ------- |
 | 1   | Protect Customer Data | 1. Encrypt Data<br>2. Maximize Data Locality |
-| 2   |       |         |
+| 2   | Design Smartwatch |         |
 | 3   |       |         |
