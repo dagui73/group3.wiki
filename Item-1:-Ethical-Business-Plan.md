@@ -32,7 +32,7 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Description |
 | --- | ----- | ----------- |
 | 1   | Protect Customer Data | We will protect our customer's data. To achieve this, we will encrypt user data and implement policy to ensure the data is kept as local as possible. |
-| 2   | Design Smartwatch | We will create a smartwatch that will allow users to track vital health and fitness data and share it with their primary care doctor only when they want to. The smartwatch will collect data with an array of sensors and communicate that data to the user’s phone where the data will be stored. Once the data is on the user’s phone they will be able to share specific data with their primary care provider. |
+| 2   | Design Smartwatch | We will create a smartwatch that will allow users to track vital health and fitness data and share it with their primary care doctor only when they want to. The smartwatch will collect data with an array of sensors and communicate that data to the user’s phone where the data will be stored. Once the data is on the user’s phone they will be able to share specific data with their primary care provider. We will stand out from the competition as a privacy focused wearable. This will be a challenge since we also intend to allow users to share their health data with their primary care doctor. However, we believe privacy is not just making it so users' data can't be shared but rather allowing them the freedom of choosing who to share it with. |
 | 3   |       |             |
 
 ### 1.C.2. Metrics
@@ -41,7 +41,7 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Metrics |
 | --- | ----- | ------- |
 | 1   | Protect Customer Data | Real world metrics: detect if our customer data is found on the internet.<br>Statistics from a bug bounty program: pay a third party to report vulnerabilities.<br>Information from a security audit: pay a specialist to asses the security of our system. |
-| 2   | Design Smartwatch |         |
+| 2   | Design Smartwatch | 1. Complete user research with at least 500 participants 50 of who should be professionals in the healthcare industry to gather insights on desired features and privacy concerns. Since our smartwatch is intended for individuals of all demographics, there should also be diversity in age groups and races to ensure a quality product for our future customers.<br>2.We will design and create a prototype for the smartwatch by incorporating user feedback from our user research that meets at least 80% of the key features.<br> 3.We will then have the smartwatch tested by at least 500 users, 50 of whom should be healthcare professionals and we should achieve at least and 85% satisfaction score. Satisfaction score will be measured by a short survey asking participants how satisfied they are with the smartwatch. Any feedback given at this stage about features that aren't accessible to certain demographics with be placed as a high priority to work on for another prototype.|
 | 3   |       |         |
 
 ### 1.C.3. Ethical Impact(s)/Issue(s)
