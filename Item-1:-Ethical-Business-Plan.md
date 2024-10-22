@@ -19,19 +19,49 @@ At Orange, it is our mission to empower people to reach their health and fitness
 1. What engages our passions?
 * We want individuals to live a healthy life. We want the wellness of our community to create a healthier community.
 2. How do we protect our user's data?
-* Firstly, we will never sell any data. We sell "healthware" devices, not people's information.
+* We will never sell any data. We sell "healthware" devices, not people's information.
 * Data will be encrypted on the device using SHA-256 and the encrypted data will be stored in NV-Flash or similar media.
 * The locality of the data matters. We believe that maintaining a strict policy of keeping data as local as possible will mitigate any widespread data breaches. 
 
 ## 1.C. Strategy with Ethical Impacts AND Ethical Safeguards
 > for the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
+
 ### 1.C.1. OKRs
 > key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples (http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer.
+
+| OKR | Title | Description |
+| --- | ----- | ----------- |
+| 1   | Protect Customer Data | We will protect our customer's data. To achieve this, we will encrypt user data and implement policy to ensure the data is kept as local as possible. |
+| 2   |       |             |
+| 3   |       |             |
+| 4   |       |             |
+
 ### 1.C.2. Metrics
 > how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs. It is important to have metrics for each OKR as this helps to functionalize and define what you mean by your OKR and can also help you develop your ideas for C.3 and C.4 below. Your metrics must be explicit. For example, you can NOT say just "customer acceptance". What does this mean? How will you measure this? A better metric would be "customer acceptance measured as the average score from a customer satisfaction survey (range 0% to 100%).
+
+| OKR | Title | Metrics |
+| --- | ----- | ------- |
+| 1   | Protect Customer Data | Real world metrics: detect if our customer data is found on the internet.<br>Statistics from a bug bounty program: pay a third party to report vulnerabilities.<br>Information from a security audit: pay a specialist to asses the security of our system. |
+| 2   |       |         |
+| 3   |       |         |
+| 4   |       |         |
 
 ### 1.C.3. Ethical Impact(s)/Issue(s)
 > For each OKR discuss the ethical impact/issues that can arise related to this outcome for your entrepreneur startup. Example: you are developing technology to monitor at-home stroke patients and you are using cameras and machine learning to monitor the patient's facial changes. EX1: One potential OKR would be to achieve 99% accuracy with the machine learning model. What are the ethical impacts -one would be that the data collected was too narrow or simple to achieve higher accuracy. For instance, the data may be biased and only taken from young subjects. This is unethical as it could mean in use that older subjects will not have the same accuracy as what is reported. EX2:Another OKR could be to have 80% user acceptance based on the average score of a user survey given to 100 customers. This could be interpreted as having the potential ethical issue of not collecting enough customer data or again some kind of bias in the selected customers (say customers with technical backgrounds that are comfortable with using technical systems) which could lead to skewed metric data
 
+| OKR | Title | Ethical Impact(s)/Issue(s) |
+| --- | ----- | ------- |
+| 1   | Protect Customer Data | [TODO: insert text] |
+| 2   |       |         |
+| 3   |       |         |
+| 4   |       |         |
+
 ### 1.C.4. Ethical Safeguards
 > For each OKR and its Ethical Impact(s)/Issue(s) you are to develop safeguards on how to avoid or reduce the ethical impacts. EX1: Following the example given in D.3 one way to safeguard against inadequate data collection would be to require a minimum number of data samples from every demographic (in this case age, you could set up age brackets of every 10 years and require a minimum of 1000 samples for each age bracket). EX2:In this example (user acceptance), again a larger number of customers and specifying a distribution of customers based on technical savvy (and other demographics) could be performed to alleviate reporting skewed metrics(you should go into detail about how this distribution is formed).
+
+| OKR | Title | Ethical Impact(s)/Issue(s) |
+| --- | ----- | ------- |
+| 1   | Protect Customer Data | [TODO: insert text] |
+| 2   |       |         |
+| 3   |       |         |
+| 4   |       |         |
