@@ -41,7 +41,7 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Metrics |
 | --- | ----- | ------- |
 | 1   | Protect Customer Data | Real world metrics: detect if our customer data is found on the internet.<br>Statistics from a bug bounty program: pay a third party to report vulnerabilities.<br>Information from a security audit: pay a specialist to asses the security of our system. |
-| 2   | Design Smartwatch | 1. Complete user research with at least 500 participants 50 of who should be professionals in the healthcare industry to gather insights on desired features and privacy concerns. Since our smartwatch is intended for individuals of all demographics, there should also be diversity in age groups and races to ensure a quality product for our future customers.<br>2.We will design and create a prototype for the smartwatch by incorporating user feedback from our user research that meets at least 80% of the key features.<br> 3.We will then have the smartwatch tested by at least 500 users, 50 of whom should be healthcare professionals and we should achieve at least and 85% satisfaction score. Satisfaction score will be measured by a short survey asking participants how satisfied they are with the smartwatch. Any feedback given at this stage about features that aren't accessible to certain demographics with be placed as a high priority to work on for another prototype.|
+| 2   | Design Smartwatch | 1. Complete user research with at least 500 participants 50 of who should be professionals in the healthcare industry to gather insights on desired features and privacy concerns. Since our smartwatch is intended for individuals of all demographics, there should also be diversity in age groups and races to ensure a quality product for our future customers.<br>2. We will design and create a prototype for the smartwatch by incorporating user feedback from our user research that meets at least 80% of the key features.<br> 3. We will then have the smartwatch tested by at least 500 users, 50 of whom should be healthcare professionals and we should achieve at least and 85% satisfaction score. Satisfaction score will be measured by a short survey asking participants how satisfied they are with the smartwatch. Any feedback given at this stage about features that aren't accessible to certain demographics with be placed as a high priority to work on for another prototype.|
 | 3   |       |         |
 
 ### 1.C.3. Ethical Impact(s)/Issue(s)
@@ -50,7 +50,7 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Ethical Impact(s)/Issue(s) |
 | --- | ----- | ------- |
 | 1   | Protect Customer Data | 1. User Privacy: Keep sensitive information private<br>2. Data Security: Protect private information from leaks<br>3. Information Misuse: Access to private information poses risk of it being misused |
-| 2   | Design Smart Watch |         |
+| 2   | Design Smart Watch | 1. Risk of uniform subject sample for user research and testing phase. This would be unethical as it could make our product inaccessible to demographics with certain skin tones or of certain ages.<br>2. Risk of participants agreeing to testing they are uncomfortable with. This would be unethical as subjects should know exactly what they are consenting to when participating in testing.<br>3. Risk of a conflict of interest as user research may involve some sort of compensation to participants which may cause them to not be as forthcoming about their opinion of the prototype made.   |
 | 3   |       |         |
 
 ### 1.C.4. Ethical Safeguards
@@ -59,5 +59,5 @@ At Orange, it is our mission to empower people to reach their health and fitness
 | OKR | Title | Ethical Safeguards |
 | --- | ----- | ------- |
 | 1   | Protect Customer Data | 1. Encrypt Data<br>2. Maximize Data Locality |
-| 2   | Design Smartwatch |         |
+| 2   | Design Smartwatch | 1. Minimize bias in data collection by performing user research and testing smartwatch on individuals of different races and age groups.<br>2. Be completely honest and forthcoming as to what the test subject is testing and why during the testing phase so they can make an informed decision. Additionally test subject may opt out of testing at any time for any reason what so ever.<br>3. Informing participants and test subjects that their opinion is important to us and that any negative or positive opinion or feedback they may have of our product will not impact their eligibility or amount of the compensation for their participation.|
 | 3   |       |         |
