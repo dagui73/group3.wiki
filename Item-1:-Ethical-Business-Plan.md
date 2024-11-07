@@ -51,7 +51,7 @@ A real-world case involving a similar situation is when MyFitnessPal was hacked 
 #### 1.C.1.4 OKR 1 Ethical Safeguards
 We intend to protect our user’s data by keeping data encrypted and as local as possible. All data should be stored locally on the device itself or collected on a device of the user's choosing, such as a smartphone. Orange Peel will issue a decryption key and allow the data to be transferred to an authenticated device belonging to the medical staff. The locality of the information should provide some insulation to attack by keeping it out of databases that have a large attack interface. Additionally, the encryption of the data should prevent the data from being easily used in the event that it is accessed by an unauthorized party.
 
-### OKR 2
+### 1.C.2 OKR 2
 #### 1.C.2.1 OKR 2 Description
 We will create a smartwatch that will allow users to track vital health and fitness data and share it with their primary care doctor only when they want to. The smartwatch will collect data with an array of sensors and communicate that data to the user’s phone where the data will be stored. Once the data is on the user’s phone they will be able to share specific data with their primary care provider. We will stand out from the competition as a privacy focused wearable. This will be a challenge since we also intend to allow users to share their health data with their primary care doctor. However, we believe privacy is not just making it so users' data can't be shared but rather allowing them the freedom of choosing who to share it with.	
 1. Complete user research with at least 500 participants 50 of who should be professionals in the healthcare industry to gather insights on desired features and privacy concerns. Since our smartwatch is intended for individuals of all demographics, there should also be diversity in age groups and races to ensure a quality product for our future customers.
@@ -95,7 +95,7 @@ In order to reduce the risks that come with the Orange smartwatch, there should 
 #### 1.C.4.3 OKR 4 Ethical Impact(s)/Issue(s)
 #### 1.C.4.4 OKR 4 Ethical Safeguards
 
-### OKR X General Format
+### 1.C.X OKR X General Format
 #### 1.C.X.1 OKR X Description
 
 #### 1.C.X.2 OKR X Metrics
