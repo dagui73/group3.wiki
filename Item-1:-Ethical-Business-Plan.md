@@ -29,20 +29,31 @@ At Orange, it is our mission to empower people to reach their health and fitness
 ### 1.C.1.1 OKR 1
 We will protect our customer's data. To achieve this, we will encrypt user data and implement policy to ensure the data is kept as local as possible.
 ### 1.C.1.2 OKR 1 Metrics
-Real world metrics: detect if our customer data is found on the internet.<br>Statistics from a bug bounty program: pay a third party to report vulnerabilities.<br>Information from a security audit: pay a specialist to asses the security of our system.
+Real world metrics: detect if our customer data is found on the internet.
+Statistics from a bug bounty program: pay a third party to report vulnerabilities.
+Information from a security audit: pay a specialist to asses the security of our system.
 ### 1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)
-1. User Privacy: Keep sensitive information private<br>2. Data Security: Protect private information from leaks<br>3. Information Misuse: Access to private information poses risk of it being misused
+1. User Privacy: Keep sensitive information private
+2. Data Security: Protect private information from leaks
+3. Information Misuse: Access to private information poses risk of it being misused
 ### 1.C.1.4 OKR 1 Ethical Safeguards
-1. Encrypt Data<br>2. Maximize Data Locality
+1. Encrypt Data
+2. Maximize Data Locality
 
 ### 1.C.2.1 OKR 2
 We will create a smartwatch that will allow users to track vital health and fitness data and share it with their primary care doctor only when they want to. The smartwatch will collect data with an array of sensors and communicate that data to the user’s phone where the data will be stored. Once the data is on the user’s phone they will be able to share specific data with their primary care provider. We will stand out from the competition as a privacy focused wearable. This will be a challenge since we also intend to allow users to share their health data with their primary care doctor. However, we believe privacy is not just making it so users' data can't be shared but rather allowing them the freedom of choosing who to share it with.
 ### 1.C.2.2 OKR 2 Metrics
-1. Complete user research with at least 500 participants 50 of who should be professionals in the healthcare industry to gather insights on desired features and privacy concerns. Since our smartwatch is intended for individuals of all demographics, there should also be diversity in age groups and races to ensure a quality product for our future customers.<br>2. We will design and create a prototype for the smartwatch by incorporating user feedback from our user research that meets at least 80% of the key features.<br> 3. We will then have the smartwatch tested by at least 500 users, 50 of whom should be healthcare professionals and we should achieve at least and 85% satisfaction score. Satisfaction score will be measured by a short survey asking participants how satisfied they are with the smartwatch. Any feedback given at this stage about features that aren't accessible to certain demographics with be placed as a high priority to work on for another prototype.
+1. Complete user research with at least 500 participants 50 of who should be professionals in the healthcare industry to gather insights on desired features and privacy concerns. Since our smartwatch is intended for individuals of all demographics, there should also be diversity in age groups and races to ensure a quality product for our future customers.
+2. We will design and create a prototype for the smartwatch by incorporating user feedback from our user research that meets at least 80% of the key features.
+3. We will then have the smartwatch tested by at least 500 users, 50 of whom should be healthcare professionals and we should achieve at least and 85% satisfaction score. Satisfaction score will be measured by a short survey asking participants how satisfied they are with the smartwatch. Any feedback given at this stage about features that aren't accessible to certain demographics with be placed as a high priority to work on for another prototype.
 ### 1.C.2.3 OKR 2 Ethical Impact(s)/Issue(s)
-1. Risk of uniform subject sample for user research and testing phase. This would be unethical as it could make our product inaccessible to demographics with certain skin tones or of certain ages.<br>2. Risk of participants agreeing to testing they are uncomfortable with. This would be unethical as subjects should know exactly what they are consenting to when participating in testing.<br>3. Risk of a conflict of interest as user research may involve some sort of compensation to participants which may cause them to not be as forthcoming about their opinion of the prototype made.
+1. Risk of uniform subject sample for user research and testing phase. This would be unethical as it could make our product inaccessible to demographics with certain skin tones or of certain ages.
+2. Risk of participants agreeing to testing they are uncomfortable with. This would be unethical as subjects should know exactly what they are consenting to when participating in testing.
+3. Risk of a conflict of interest as user research may involve some sort of compensation to participants which may cause them to not be as forthcoming about their opinion of the prototype made.
 ### 1.C.2.4 OKR 2 Ethical Safeguards
-1. Minimize bias in data collection by performing user research and testing smartwatch on individuals of different races and age groups.<br>2. Be completely honest and forthcoming as to what the test subject is testing and why during the testing phase so they can make an informed decision. Additionally test subject may opt out of testing at any time for any reason what so ever.<br>3. Informing participants and test subjects that their opinion is important to us and that any negative or positive opinion or feedback they may have of our product will not impact their eligibility or amount of the compensation for their participation.
+1. Minimize bias in data collection by performing user research and testing smartwatch on individuals of different races and age groups.
+2. Be completely honest and forthcoming as to what the test subject is testing and why during the testing phase so they can make an informed decision. Additionally test subject may opt out of testing at any time for any reason what so ever.
+3. Informing participants and test subjects that their opinion is important to us and that any negative or positive opinion or feedback they may have of our product will not impact their eligibility or amount of the compensation for their participation.
 
 ### 1.C.3.1 OKR 3
 ### 1.C.3.2 OKR 3 Metrics
