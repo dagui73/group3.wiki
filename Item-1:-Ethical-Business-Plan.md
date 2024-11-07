@@ -85,7 +85,8 @@ There are three stakeholders. The first one is the user who owns the smartwatch,
 #### 1.C.3.3 OKR 3 Ethical Impact(s)/Issue(s)
 A major issue the company could face is feeding the user and healthcare provider with inaccurate health information. These issues could either raise alarm where there is none, or fail to indicate a real problem that arises, impacting the well being of the user. If the smartwatches are unable to assist with health tracking the way they're meant to, the product will have failed to deliver on its promises. This failure will lead to a loss of reputation, increased negative reviews, decreased user satisfaction, and overall a drop in sales.
 A recently updated study shows that similar products tend to read inaccurate information from its users. "Wearable devices have as much as 20% error when measuring heart rate, and caloric expenditure measurements can be off by as much as 100%."
-### 1.C.3.4 OKR 3 Ethical Safeguards
+
+#### 1.C.3.4 OKR 3 Ethical Safeguards
 In order to reduce the risks that come with the Orange smartwatch, there should be some safeguards in place. One could be a warning to every user that the device can't gather health data with total accuracy and should not be trusted by the user or healthcare provider, as well as list functions that may not be fully reliable. Another way to reduce the possible inaccuracies is to include a mandatory calibration on first use so every device can be more personalized to users.
 
 ### 1.C.4 OKR 4
@@ -96,10 +97,13 @@ In order to reduce the risks that come with the Orange smartwatch, there should 
 
 ### OKR X General Format
 #### 1.C.X.1 OKR X Description
+
 #### 1.C.X.2 OKR X Metrics
 > how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs. It is important to have metrics for each OKR as this helps to functionalize and define what you mean by your OKR and can also help you develop your ideas for C.3 and C.4 below. Your metrics must be explicit. For example, you can NOT say just "customer acceptance". What does this mean? How will you measure this? A better metric would be "customer acceptance measured as the average score from a customer satisfaction survey (range 0% to 100%).
+
 #### 1.C.X.3 OKR X Ethical Impact(s)/Issue(s)
 > For each OKR discuss the ethical impact/issues that can arise related to this outcome for your entrepreneur startup. Example: you are developing technology to monitor at-home stroke patients and you are using cameras and machine learning to monitor the patient's facial changes. EX1: One potential OKR would be to achieve 99% accuracy with the machine learning model. What are the ethical impacts -one would be that the data collected was too narrow or simple to achieve higher accuracy. For instance, the data may be biased and only taken from young subjects. This is unethical as it could mean in use that older subjects will not have the same accuracy as what is reported. EX2:Another OKR could be to have 80% user acceptance based on the average score of a user survey given to 100 customers. This could be interpreted as having the potential ethical issue of not collecting enough customer data or again some kind of bias in the selected customers (say customers with technical backgrounds that are comfortable with using technical systems) which could lead to skewed metric data
+
 #### 1.C.X.4 OKR X Ethical Safeguards
 > For each OKR and its Ethical Impact(s)/Issue(s) you are to develop safeguards on how to avoid or reduce the ethical impacts. EX1: Following the example given in D.3 one way to safeguard against inadequate data collection would be to require a minimum number of data samples from every demographic (in this case age, you could set up age brackets of every 10 years and require a minimum of 1000 samples for each age bracket). EX2:In this example (user acceptance), again a larger number of customers and specifying a distribution of customers based on technical savvy (and other demographics) could be performed to alleviate reporting skewed metrics(you should go into detail about how this distribution is formed).
 
